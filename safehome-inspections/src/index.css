@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1a355b;
+  --color-accent: #f97316;
+  --color-background-light: #f6f7f8;
+  --color-background-dark: #13181f;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background-light text-slate-900 font-sans;
+  }
+}
+
+/* Custom Accordion Styles */
+details summary::-webkit-details-marker {
+  display: none;
+}
